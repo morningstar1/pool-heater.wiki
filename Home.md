@@ -19,15 +19,15 @@
 http://cacheattack.blogspot.de/2011/06/quick-overview-on-interfacing-msp430.html
 
 ### Crystal
-[http://www.msp430launchpad.com/2012/03/using-aclk-and-32khz-crystal.html adding a 32kHz crystal]
+[adding a 32kHz crystal](http://www.msp430launchpad.com/2012/03/using-aclk-and-32khz-crystal.html)
 
 ### Toolchain
-[http://wiki.ubuntuusers.de/MSP430-Toolchain debugging msp430]
+[debugging msp430](http://wiki.ubuntuusers.de/MSP430-Toolchain)
 
 ### Chips
 You need at least 14 GPIO Pins and an ADC with 2 Channels.
 
-[http://www.ti.com/lit/gpn/msp430g2232 MSP430g2232] or [http://www.ti.com/lit/gpn/msp430g2553 MS430g2553] in DIP Package
+[MSP430g2232](http://www.ti.com/lit/gpn/msp430g2232) or [MS430g2553](http://www.ti.com/lit/gpn/msp430g2553) in DIP Package
 
 ### Documentation
-[http://www.ti.com/lit/ug/slau144j/slau144j.pdf MSP430x2xx User Guide]
+[MSP430x2xx User Guide](http://www.ti.com/lit/ug/slau144j/slau144j.pdf)
